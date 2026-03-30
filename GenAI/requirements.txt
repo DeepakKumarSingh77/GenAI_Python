@@ -1,0 +1,21 @@
+langchain
+langchain-openai
+langchain-community
+openai
+python-dotenv
+streamlit
+langchain-mistralai
+
+# Groq
+groq
+
+# Google Gemini
+google-generativeai
+
+# Mistral
+mistralai
+
+
+tiktoken
+faiss-cpu
+chromadb
